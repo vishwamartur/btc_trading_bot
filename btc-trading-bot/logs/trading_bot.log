@@ -1,0 +1,236 @@
+2025-10-01 19:37:14 - BTCTradingBot - INFO - Initializing BTC Trading Bot...
+2025-10-01 19:37:14 - BTCTradingBot - INFO - Testing connections...
+2025-10-01 19:41:01 - BTCTradingBot - INFO - Initializing BTC Trading Bot...
+2025-10-01 19:41:01 - BTCTradingBot - INFO - ✅ Bot initialized successfully
+2025-10-01 19:41:01 - BTCTradingBot - INFO - Testing connections...
+2025-10-01 19:42:13 - BTCTradingBot - ERROR - ❌ Perplexity AI connection failed
+2025-10-01 19:45:14 - BTCTradingBot - INFO - Initializing BTC Trading Bot...
+2025-10-01 19:45:14 - BTCTradingBot - INFO - ✅ Bot initialized successfully
+2025-10-01 19:45:14 - BTCTradingBot - INFO - Testing connections...
+2025-10-01 19:45:19 - BTCTradingBot - WARNING - [WARN] Perplexity AI unavailable - Bot will use technical indicators only
+2025-10-01 19:45:19 - BTCTradingBot - INFO - [INFO] The bot can still trade using technical analysis (RSI, MACD, etc.)
+2025-10-01 19:45:19 - BTCTradingBot - INFO - [OK] Essential connections successful - Bot ready to run
+2025-10-01 19:46:20 - BTCTradingBot - INFO - Initializing BTC Trading Bot...
+2025-10-01 19:46:20 - BTCTradingBot - INFO - ✅ Bot initialized successfully
+2025-10-01 19:46:20 - BTCTradingBot - INFO - Testing connections...
+2025-10-01 19:46:26 - BTCTradingBot - WARNING - [WARN] Perplexity AI unavailable - Bot will use technical indicators only
+2025-10-01 19:46:26 - BTCTradingBot - INFO - [INFO] The bot can still trade using technical analysis (RSI, MACD, etc.)
+2025-10-01 19:46:26 - BTCTradingBot - INFO - [OK] Essential connections successful - Bot ready to run
+2025-10-01 19:47:01 - BTCTradingBot - INFO - Initializing BTC Trading Bot...
+2025-10-01 19:47:01 - BTCTradingBot - INFO - ✅ Bot initialized successfully
+2025-10-01 19:47:01 - BTCTradingBot - INFO - Testing connections...
+2025-10-01 19:47:05 - BTCTradingBot - WARNING - [WARN] Perplexity AI unavailable - Bot will use technical indicators only
+2025-10-01 19:47:05 - BTCTradingBot - INFO - [INFO] The bot can still trade using technical analysis (RSI, MACD, etc.)
+2025-10-01 19:47:05 - BTCTradingBot - INFO - [OK] Essential connections successful - Bot ready to run
+2025-10-01 19:48:39 - BTCTradingBot - INFO - Initializing BTC Trading Bot...
+2025-10-01 19:48:39 - BTCTradingBot - INFO - ✅ Bot initialized successfully
+2025-10-01 19:48:39 - BTCTradingBot - INFO - Testing connections...
+2025-10-01 19:49:08 - BTCTradingBot - INFO - [OK] Perplexity AI connected - AI-powered signals enabled
+2025-10-01 19:49:08 - BTCTradingBot - INFO - [OK] Essential connections successful - Bot ready to run
+2025-10-01 19:50:13 - BTCTradingBot - INFO - Initializing BTC Trading Bot...
+2025-10-01 19:50:13 - BTCTradingBot - INFO - ✅ Bot initialized successfully
+2025-10-01 19:50:13 - BTCTradingBot - INFO - Testing connections...
+2025-10-01 19:51:11 - BTCTradingBot - INFO - [OK] Perplexity AI connected - AI-powered signals enabled
+2025-10-01 19:51:11 - BTCTradingBot - INFO - [OK] Essential connections successful - Bot ready to run
+2025-10-01 19:51:11 - BTCTradingBot - INFO - 🚀 Starting trading loop...
+2025-10-01 19:51:11 - BTCTradingBot - INFO - 
+============================================================
+2025-10-01 19:51:11 - BTCTradingBot - INFO - 📊 Trading Iteration #1
+2025-10-01 19:51:11 - BTCTradingBot - INFO - ============================================================
+2025-10-01 19:51:11 - BTCTradingBot - INFO - Current BTC Price: $117,232.90
+2025-10-01 19:51:12 - BTCTradingBot - INFO - No decision made (waiting for next interval)
+2025-10-01 19:51:12 - BTCTradingBot - INFO - Waiting 300 seconds until next analysis...
+2025-10-01 19:53:55 - BTCTradingBot - INFO - 
+🛑 Shutting down bot...
+2025-10-01 19:53:55 - BTCTradingBot - INFO - 
+📊 Final Performance Report:
+2025-10-01 19:53:55 - BTCTradingBot - INFO - ✅ Bot shutdown complete
+2025-10-01 21:28:02 - BTCTradingBot - INFO - Initializing BTC Trading Bot...
+2025-10-01 21:28:02 - BTCTradingBot - INFO - ✅ Bot initialized successfully
+2025-10-01 21:28:02 - BTCTradingBot - INFO - Testing connections...
+2025-10-01 21:28:48 - BTCTradingBot - WARNING - [WARN] Perplexity AI unavailable - Bot will use technical indicators only
+2025-10-01 21:28:48 - BTCTradingBot - INFO - [INFO] The bot can still trade using technical analysis (RSI, MACD, etc.)
+2025-10-01 21:28:48 - BTCTradingBot - INFO - [OK] Essential connections successful - Bot ready to run
+2025-10-01 21:28:48 - BTCTradingBot - INFO - 🚀 Starting trading loop...
+2025-10-01 21:28:48 - BTCTradingBot - INFO - 
+============================================================
+2025-10-01 21:28:48 - BTCTradingBot - INFO - 📊 Trading Iteration #1
+2025-10-01 21:28:48 - BTCTradingBot - INFO - ============================================================
+2025-10-01 21:28:48 - BTCTradingBot - INFO - Current BTC Price: $117,361.44
+2025-10-01 21:28:49 - BTCTradingBot - INFO - No decision made (waiting for next interval)
+2025-10-01 21:28:49 - BTCTradingBot - INFO - Waiting 300 seconds until next analysis...
+2025-10-01 21:33:49 - BTCTradingBot - INFO - 
+============================================================
+2025-10-01 21:33:49 - BTCTradingBot - INFO - 📊 Trading Iteration #2
+2025-10-01 21:33:49 - BTCTradingBot - INFO - ============================================================
+2025-10-01 21:33:51 - BTCTradingBot - INFO - Current BTC Price: $117,377.36
+2025-10-01 21:33:56 - BTCTradingBot - INFO - No decision made (waiting for next interval)
+2025-10-01 21:33:56 - BTCTradingBot - INFO - Waiting 300 seconds until next analysis...
+2025-10-01 21:38:56 - BTCTradingBot - INFO - 
+============================================================
+2025-10-01 21:38:56 - BTCTradingBot - INFO - 📊 Trading Iteration #3
+2025-10-01 21:38:56 - BTCTradingBot - INFO - ============================================================
+2025-10-01 21:38:57 - BTCTradingBot - INFO - Current BTC Price: $117,686.28
+2025-10-01 21:38:58 - BTCTradingBot - INFO - No decision made (waiting for next interval)
+2025-10-01 21:38:58 - BTCTradingBot - INFO - Waiting 300 seconds until next analysis...
+2025-10-01 21:39:02 - BTCTradingBot - INFO - 
+🛑 Shutting down bot...
+2025-10-01 21:39:02 - BTCTradingBot - INFO - 
+📊 Final Performance Report:
+2025-10-01 21:39:02 - BTCTradingBot - INFO - ✅ Bot shutdown complete
+2025-10-01 21:44:57 - BTCTradingBot - INFO - Initializing BTC Trading Bot...
+2025-10-01 21:44:57 - BTCTradingBot - INFO - ✅ Bot initialized successfully
+2025-10-01 21:44:57 - BTCTradingBot - INFO - Testing connections...
+2025-10-01 21:45:26 - BTCTradingBot - INFO - [OK] Perplexity AI connected - AI-powered signals enabled
+2025-10-01 21:45:26 - BTCTradingBot - INFO - [INFO] Operating in HYBRID mode (AI 40% + Technical 60%)
+2025-10-01 21:45:26 - BTCTradingBot - INFO - [OK] Essential connections successful - Bot ready to run
+2025-10-01 21:48:46 - BTCTradingBot - INFO - Initializing BTC Trading Bot...
+2025-10-01 21:48:46 - BTCTradingBot - INFO - ✅ Bot initialized successfully
+2025-10-01 21:48:46 - BTCTradingBot - INFO - Testing connections...
+2025-10-01 21:49:04 - BTCTradingBot - INFO - [OK] Perplexity AI connected - AI-powered signals enabled
+2025-10-01 21:49:04 - BTCTradingBot - INFO - [INFO] Operating in HYBRID mode (AI 40% + Technical 60%)
+2025-10-01 21:49:04 - BTCTradingBot - INFO - [OK] Essential connections successful - Bot ready to run
+2025-10-01 21:49:04 - BTCTradingBot - INFO - 🚀 Starting trading loop...
+2025-10-01 21:49:04 - BTCTradingBot - INFO - 
+============================================================
+2025-10-01 21:49:04 - BTCTradingBot - INFO - 📊 Trading Iteration #1
+2025-10-01 21:49:04 - BTCTradingBot - INFO - ============================================================
+2025-10-01 21:49:05 - BTCTradingBot - INFO - Current BTC Price: $117,723.44
+2025-10-01 21:49:05 - BTCTradingBot - INFO - Operating Mode: [HYBRID]
+2025-10-01 21:49:05 - BTCTradingBot - INFO - No decision made (waiting for next interval)
+2025-10-01 21:49:05 - BTCTradingBot - INFO - Waiting 300 seconds until next analysis...
+2025-10-01 21:51:38 - BTCTradingBot - INFO - 
+🛑 Shutting down bot...
+2025-10-01 21:51:38 - BTCTradingBot - INFO - 
+📊 Final Performance Report:
+2025-10-01 21:51:38 - BTCTradingBot - INFO - ✅ Bot shutdown complete
+2025-10-01 21:53:02 - BTCTradingBot - INFO - Initializing BTC Trading Bot...
+2025-10-01 21:53:02 - BTCTradingBot - INFO - ✅ Bot initialized successfully
+2025-10-01 21:53:02 - BTCTradingBot - INFO - Testing connections...
+2025-10-01 21:53:17 - BTCTradingBot - INFO - [OK] Perplexity AI connected - AI-powered signals enabled
+2025-10-01 21:53:17 - BTCTradingBot - INFO - [INFO] Operating in HYBRID mode (AI 40% + Technical 60%)
+2025-10-01 21:53:17 - BTCTradingBot - INFO - [OK] Essential connections successful - Bot ready to run
+2025-10-01 21:57:30 - BTCTradingBot - INFO - Initializing BTC Trading Bot...
+2025-10-01 21:57:30 - BTCTradingBot - INFO - ✅ Bot initialized successfully
+2025-10-01 21:57:30 - BTCTradingBot - INFO - Testing connections...
+2025-10-01 21:57:44 - BTCTradingBot - INFO - [OK] Perplexity AI connected - AI-powered signals enabled
+2025-10-01 21:57:44 - BTCTradingBot - INFO - [INFO] Operating in HYBRID mode (AI 40% + Technical 60%)
+2025-10-01 21:57:44 - BTCTradingBot - INFO - [OK] Essential connections successful - Bot ready to run
+2025-10-01 21:57:44 - BTCTradingBot - INFO - 🚀 Starting trading loop...
+2025-10-01 21:57:44 - BTCTradingBot - INFO - 
+============================================================
+2025-10-01 21:57:44 - BTCTradingBot - INFO - 📊 Trading Iteration #1
+2025-10-01 21:57:44 - BTCTradingBot - INFO - ============================================================
+2025-10-01 21:57:44 - BTCTradingBot - INFO - Current BTC Price: $117,856.43
+2025-10-01 21:57:44 - BTCTradingBot - INFO - Operating Mode: [HYBRID]
+2025-10-01 21:57:53 - BTCTradingBot - INFO - No decision made (waiting for next interval)
+2025-10-01 21:57:53 - BTCTradingBot - INFO - Waiting 300 seconds until next analysis...
+2025-10-01 22:02:53 - BTCTradingBot - INFO - 
+============================================================
+2025-10-01 22:02:53 - BTCTradingBot - INFO - 📊 Trading Iteration #2
+2025-10-01 22:02:53 - BTCTradingBot - INFO - ============================================================
+2025-10-01 22:02:54 - BTCTradingBot - INFO - Current BTC Price: $117,808.18
+2025-10-01 22:02:54 - BTCTradingBot - INFO - Operating Mode: [HYBRID]
+2025-10-01 22:02:57 - BTCTradingBot - INFO - No decision made (waiting for next interval)
+2025-10-01 22:02:57 - BTCTradingBot - INFO - Waiting 300 seconds until next analysis...
+2025-10-01 22:03:46 - BTCTradingBot - INFO - 
+🛑 Shutting down bot...
+2025-10-01 22:03:46 - BTCTradingBot - INFO - 
+📊 Final Performance Report:
+2025-10-01 22:03:46 - BTCTradingBot - INFO - ✅ Bot shutdown complete
+2025-10-01 22:03:50 - BTCTradingBot - INFO - Initializing BTC Trading Bot...
+2025-10-01 22:03:50 - BTCTradingBot - INFO - ✅ Bot initialized successfully
+2025-10-01 22:03:50 - BTCTradingBot - INFO - Testing connections...
+2025-10-01 22:03:57 - BTCTradingBot - INFO - [OK] Perplexity AI connected - AI-powered signals enabled
+2025-10-01 22:03:57 - BTCTradingBot - INFO - [INFO] Operating in HYBRID mode (AI 40% + Technical 60%)
+2025-10-01 22:03:57 - BTCTradingBot - INFO - [OK] Essential connections successful - Bot ready to run
+2025-10-01 22:06:42 - BTCTradingBot - INFO - Initializing BTC Trading Bot...
+2025-10-01 22:06:42 - BTCTradingBot - INFO - ✅ Bot initialized successfully
+2025-10-01 22:06:42 - BTCTradingBot - INFO - Testing connections...
+2025-10-01 22:06:54 - BTCTradingBot - INFO - [OK] Perplexity AI connected - AI-powered signals enabled
+2025-10-01 22:06:54 - BTCTradingBot - INFO - [INFO] Operating in HYBRID mode (AI 40% + Technical 60%)
+2025-10-01 22:06:54 - BTCTradingBot - INFO - [OK] Essential connections successful - Bot ready to run
+2025-10-01 22:08:47 - BTCTradingBot - INFO - Initializing BTC Trading Bot...
+2025-10-01 22:08:47 - BTCTradingBot - INFO - ✅ Bot initialized successfully
+2025-10-01 22:08:47 - BTCTradingBot - INFO - Testing connections...
+2025-10-01 22:08:55 - BTCTradingBot - INFO - [OK] Perplexity AI connected - AI-powered signals enabled
+2025-10-01 22:08:55 - BTCTradingBot - INFO - [INFO] Operating in HYBRID mode (AI 40% + Technical 60%)
+2025-10-01 22:08:55 - BTCTradingBot - INFO - [OK] Essential connections successful - Bot ready to run
+2025-10-01 22:18:40 - BTCTradingBot - INFO - Initializing BTC Trading Bot...
+2025-10-01 22:18:41 - BTCTradingBot - INFO - ✅ Bot initialized successfully
+2025-10-01 22:18:41 - BTCTradingBot - INFO - Testing connections...
+2025-10-01 22:18:49 - BTCTradingBot - INFO - [OK] Perplexity AI connected - AI-powered signals enabled
+2025-10-01 22:18:49 - BTCTradingBot - INFO - [INFO] Operating in HYBRID mode (AI 40% + Technical 60%)
+2025-10-01 22:18:49 - BTCTradingBot - INFO - [OK] Essential connections successful - Bot ready to run
+2025-10-01 22:18:49 - BTCTradingBot - INFO - 🚀 Starting trading loop...
+2025-10-01 22:18:49 - BTCTradingBot - INFO - 
+============================================================
+2025-10-01 22:18:49 - BTCTradingBot - INFO - 📊 Trading Iteration #1
+2025-10-01 22:18:49 - BTCTradingBot - INFO - ============================================================
+2025-10-01 22:18:49 - BTCTradingBot - INFO - Current BTC Price: $117,922.63
+2025-10-01 22:18:49 - BTCTradingBot - INFO - Operating Mode: [HYBRID]
+2025-10-01 22:19:06 - BTCTradingBot - INFO - No decision made (waiting for next interval)
+2025-10-01 22:19:06 - BTCTradingBot - INFO - Waiting 300 seconds until next analysis...
+2025-10-01 22:24:06 - BTCTradingBot - INFO - 
+============================================================
+2025-10-01 22:24:06 - BTCTradingBot - INFO - 📊 Trading Iteration #2
+2025-10-01 22:24:06 - BTCTradingBot - INFO - ============================================================
+2025-10-01 22:24:07 - BTCTradingBot - INFO - Current BTC Price: $117,753.59
+2025-10-01 22:24:07 - BTCTradingBot - INFO - Operating Mode: [HYBRID]
+2025-10-01 22:24:20 - BTCTradingBot - INFO - No decision made (waiting for next interval)
+2025-10-01 22:24:20 - BTCTradingBot - INFO - Waiting 300 seconds until next analysis...
+2025-10-01 22:24:26 - BTCTradingBot - INFO - 
+🛑 Shutting down bot...
+2025-10-01 22:24:26 - BTCTradingBot - INFO - 
+📊 Final Performance Report:
+2025-10-01 22:24:26 - BTCTradingBot - INFO - ✅ Bot shutdown complete
+2025-10-01 22:25:15 - BTCTradingBot - INFO - Initializing BTC Trading Bot...
+2025-10-01 22:25:15 - BTCTradingBot - INFO - ✅ Bot initialized successfully
+2025-10-01 22:25:15 - BTCTradingBot - INFO - Testing connections...
+2025-10-01 22:25:23 - BTCTradingBot - INFO - [OK] Perplexity AI connected - AI-powered signals enabled
+2025-10-01 22:25:23 - BTCTradingBot - INFO - [INFO] Operating in HYBRID mode (AI 40% + Technical 60%)
+2025-10-01 22:25:23 - BTCTradingBot - INFO - [OK] Essential connections successful - Bot ready to run
+2025-10-01 22:27:03 - BTCTradingBot - INFO - Initializing BTC Trading Bot...
+2025-10-01 22:27:03 - BTCTradingBot - INFO - ✅ Bot initialized successfully
+2025-10-01 22:27:03 - BTCTradingBot - INFO - Testing connections...
+2025-10-01 22:27:09 - BTCTradingBot - INFO - [OK] Perplexity AI connected - AI-powered signals enabled
+2025-10-01 22:27:09 - BTCTradingBot - INFO - [INFO] Operating in HYBRID mode (AI 40% + Technical 60%)
+2025-10-01 22:27:09 - BTCTradingBot - INFO - [OK] Essential connections successful - Bot ready to run
+2025-10-01 22:27:09 - BTCTradingBot - INFO - 🚀 Starting trading loop...
+2025-10-01 22:27:09 - BTCTradingBot - INFO - 
+============================================================
+2025-10-01 22:27:09 - BTCTradingBot - INFO - 📊 Trading Iteration #1
+2025-10-01 22:27:09 - BTCTradingBot - INFO - ============================================================
+2025-10-01 22:27:10 - BTCTradingBot - INFO - Current BTC Price: $117,536.65
+2025-10-01 22:27:10 - BTCTradingBot - INFO - Operating Mode: [HYBRID]
+2025-10-01 22:27:23 - BTCTradingBot - INFO - No decision made (waiting for next interval)
+2025-10-01 22:27:23 - BTCTradingBot - INFO - Waiting 300 seconds until next analysis...
+2025-10-01 22:32:23 - BTCTradingBot - INFO - 
+============================================================
+2025-10-01 22:32:23 - BTCTradingBot - INFO - 📊 Trading Iteration #2
+2025-10-01 22:32:23 - BTCTradingBot - INFO - ============================================================
+2025-10-01 22:32:24 - BTCTradingBot - INFO - Current BTC Price: $117,583.76
+2025-10-01 22:32:24 - BTCTradingBot - INFO - Operating Mode: [HYBRID]
+2025-10-01 22:32:57 - BTCTradingBot - INFO - No decision made (waiting for next interval)
+2025-10-01 22:32:57 - BTCTradingBot - INFO - Waiting 300 seconds until next analysis...
+2025-10-01 22:37:57 - BTCTradingBot - INFO - 
+============================================================
+2025-10-01 22:37:57 - BTCTradingBot - INFO - 📊 Trading Iteration #3
+2025-10-01 22:37:57 - BTCTradingBot - INFO - ============================================================
+2025-10-01 22:37:58 - BTCTradingBot - INFO - Current BTC Price: $117,499.40
+2025-10-01 22:37:58 - BTCTradingBot - INFO - Operating Mode: [HYBRID]
+2025-10-01 22:38:17 - BTCTradingBot - INFO - No decision made (waiting for next interval)
+2025-10-01 22:38:17 - BTCTradingBot - INFO - Waiting 300 seconds until next analysis...
+2025-10-01 22:43:17 - BTCTradingBot - INFO - 
+============================================================
+2025-10-01 22:43:17 - BTCTradingBot - INFO - 📊 Trading Iteration #4
+2025-10-01 22:43:17 - BTCTradingBot - INFO - ============================================================
+2025-10-01 22:43:18 - BTCTradingBot - INFO - Current BTC Price: $117,423.91
+2025-10-01 22:43:18 - BTCTradingBot - INFO - Operating Mode: [HYBRID]
+2025-10-01 22:43:34 - BTCTradingBot - INFO - No decision made (waiting for next interval)
+2025-10-01 22:43:34 - BTCTradingBot - INFO - Waiting 300 seconds until next analysis...
+2025-10-01 22:45:55 - BTCTradingBot - INFO - 
+🛑 Shutting down bot...
+2025-10-01 22:45:55 - BTCTradingBot - INFO - 
+📊 Final Performance Report:
+2025-10-01 22:45:55 - BTCTradingBot - INFO - ✅ Bot shutdown complete

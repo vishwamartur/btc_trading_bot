@@ -1,0 +1,9 @@
+Phase,Duration,Key_Deliverables,Success_Criteria
+Phase 1: Foundation Setup,3-5 days,"Dev environment, API keys, basic architecture","All APIs connected, code repository setup"
+Phase 2: Data Integration,5-7 days,"Real-time BTC price feeds, historical data pipeline",Live BTC/USD data streaming successfully
+Phase 3: Perplexity AI Integration,7-10 days,"Perplexity API integration, prompt engineering",Perplexity AI providing consistent analysis
+Phase 4: Basic Trading Logic,10-14 days,"Trading signal generation, decision engine",Trading signals generated with >60% accuracy
+Phase 5: Risk Management,7-10 days,"Position sizing, stop losses, portfolio protection",Risk controls preventing >2% daily losses
+Phase 6: Paper Trading,14-21 days,"Simulated trading, performance tracking",Profitable paper trading for 2+ weeks
+Phase 7: Live Trading,7-14 days,"Real money deployment, monitoring system",Live trading with positive ROI
+Phase 8: Optimization & Scaling,30+ days,"ML improvements, advanced strategies",Automated optimization and scaling
